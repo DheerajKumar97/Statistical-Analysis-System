@@ -1,0 +1,24 @@
+                                                   The Jenner System               07:51 Sunday, December 27, 2026     1
+
+                                                    Obs    ID    AMT
+
+                                                     1     10    150
+                                                     2     10    100
+                                                     3     25    150
+                                                     4     25    150
+                                                     5     25    150
+                                                     6     30    600
+                                                     7     30    300
+
+                                                   The Jenner System               07:51 Sunday, December 27, 2026     2
+
+                                              Obs    ID    AMT    sumbyid
+
+                                               1     10    150       150
+                                               2     10    100       250
+                                               3     25    150       400
+                                               4     25    150       550
+                                               5     25    150       700
+                                               6     30    600      1300
+                                               7     30    300      1600
+

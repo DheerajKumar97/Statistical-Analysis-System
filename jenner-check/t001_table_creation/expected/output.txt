@@ -1,0 +1,30 @@
+                                                   The Jenner System               07:51 Sunday, December 27, 2026     1
+
+                                   Obs    Name        Age    Qualification     Sex
+
+                                    1     Dheeraj      1         BTech        Male
+                                    2     RajKumar     0         BTech        Male
+                                    3     Rahul        2         BTech        Male
+                                    4     Nandhine     1         BTech        Female
+
+                                                    Student_DataBase               07:51 Sunday, December 27, 2026     2
+
+                            Obs    Name         Age    Qualification     Sex       BirthDate
+
+                             1     Dheeraj       25        BTech        Male      20/12/1997
+                             2     RajKumar      18        BTech        Male      12/02/1997
+                             3     Rahul         20        BTech        Male      02/07/1997
+                             4     Nandhinee     21        BTech        Female    06/04/1997
+                             5     Bhuvanesh      .        BTech        Male      10/05/1997
+
+                                                    Student_DataBase               07:51 Sunday, December 27, 2026     3
+
+                                     Student_
+            Obs     Course_Name      Name         Age    Qualification     Sex       Join_Date      End_Date
+
+             1     Data_Analytics    Dheeraj       25        BTech        Male      20/12/2017    20/12/2019
+             2     Data_Analytics    RajKumar      18        BTech        Male      12/02/2017    12/02/2019
+             3     Data_Analytics    Rahul         20        BTech        Male      02/07/2017    02/07/2019
+             4     Data_Analytics    Chandhini     21        BTech        Female    06/04/2017    06/04/2019
+             5     Data_Analytics    Bhuvanesh      .                     Male      10/05/2017    10/05/2019
+

@@ -1,0 +1,89 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4
+5          /*=============================================================================================*/
+6          /* 1)  DATASET MANIPULATION */
+7          /*=============================================================================================*/
+8
+9          data sample_char_num (rename=(gender_code=gender) drop=gender);
+10          input gender $;
+11          if upcase(gender) = 'M' then gender_code=1;/*assign 1 to male*/
+12          if upcase(gender) = 'F' then gender_code=2;/*assign 0 to female*/
+13         /*if gender_code = 1;/*to filter male(1) rows*/
+14         datalines;
+19         ;
+20         run;
+
+NOTE: The data set WORK.SAMPLE_CHAR_NUM has 4 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21
+22         data test;
+23         set sample_char_num;
+24         where gender eq 1;
+25         run;
+
+NOTE: There were 2 observations read from the data set WORK.SAMPLE_CHAR_NUM.
+      WHERE gender=1;
+NOTE: The data set WORK.TEST has 2 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26
+27         /*=============================================================================================*/
+28         /* 2)  GETTING CUMMULATIVE SUM */
+29         /*=============================================================================================*/
+30
+31         data have;
+32         input ID  AMT;
+33         cards;
+42         ;
+43         run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.HAVE has 7 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+44         proc print data = have;
+45
+46
+47         data want;
+
+NOTE: There were 7 observations read from the data set WORK.HAVE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+48           set have;
+49           by id notsorted;
+50           if first.id then sumbyid+0;
+51             sumbyid+amt;
+52         run;
+
+NOTE: There were 7 observations read from the data set WORK.HAVE.
+NOTE: The data set WORK.WANT has 7 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+53         proc print data = want;
+54
+
+NOTE: There were 7 observations read from the data set WORK.WANT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

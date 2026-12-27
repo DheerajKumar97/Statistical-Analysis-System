@@ -1,0 +1,92 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*======================================================================================================================*/
+5          /* 1)  SIMPLE TABLE */
+6          /*======================================================================================================================*/
+7
+8          data SimpleTable;
+9          input Name$ Age Qualification$  Sex$;
+10         if Age < 20 then Age = 0; else if Age > 20 then Age = 1; else Age = 2;
+11         datalines;
+16         ;
+17         run;
+
+NOTE: The data set WORK.SIMPLETABLE has 4 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18
+19         proc print data=SimpleTable;
+20
+21
+22
+23         /*======================================================================================================================*/
+24         /* 2) TABLE with dates format */
+25         /*======================================================================================================================*/
+26
+27         data dheeraj;
+
+NOTE: There were 4 observations read from the data set WORK.SIMPLETABLE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28         input Name$15.  Age   Qualification$    Sex$    BirthDate;
+29         informat BirthDate ddmmyy10.;
+30         format BirthDate ddmmyy10.;
+31         datalines;
+37         ;
+38         run;
+
+NOTE: The data set WORK.DHEERAJ has 5 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+39
+40         proc print data=dheeraj;
+41
+42         /*======================================================================================================================*/
+43         /* 3)  CLASS TABLE */
+44         /*======================================================================================================================*/
+45
+46         title Student_DataBase;
+47         data Class;
+
+NOTE: There were 5 observations read from the data set WORK.DHEERAJ.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+48         input Course_Name$15.  Student_Name$15.  Age  Qualification$10.  Sex$  Join_Date   End_Date;
+49         informat Join_Date ddmmyy10.;
+50         format Join_Date ddmmyy10.;
+51         informat End_Date ddmmyy10.;
+52         format End_Date ddmmyy10.;
+53         datalines;
+59         ;
+60         run;
+
+NOTE: The data set WORK.CLASS has 5 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+61
+62         proc print data=Class;
+63
+
+NOTE: There were 5 observations read from the data set WORK.CLASS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
