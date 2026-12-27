@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-27T07:51:39.600165Z",
+  "_captured_run_id": "r_3d583fa9403c4400a9eb7185e893ea6c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SIMPLETABLE has 4 observations and 4 variables.",
+    "NOTE: The data set WORK.DHEERAJ has 5 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

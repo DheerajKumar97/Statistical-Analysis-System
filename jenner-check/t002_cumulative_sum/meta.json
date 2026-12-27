@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cumulative_sum",
+  "source_file": "SAS_Data_Manipulation.sas",
+  "source_blob_sha": "ada69fd535a364c1fdd1512b5ab39a4707b857ba",
+  "source_commit": "a33b281c3cbec4dea80da22fe6132d98aa6eaf46",
+  "notes": "Script lines unmodified: sections 1-2 (gender recode, running sum with BY NOTSORTED); the Iris.csv sections are not included"
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_table_creation",
+  "source_file": "SAS_Table_Creation.sas",
+  "source_blob_sha": "cbb51522cf61fb403dce04efd40a3fea083f0b32",
+  "source_commit": "a33b281c3cbec4dea80da22fe6132d98aa6eaf46",
+  "notes": "Script lines unmodified: sections 1-3 (inline datalines tables); section 4 reads a local Iris.csv and is not included"
+}
